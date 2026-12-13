@@ -23,3 +23,4 @@ This file records changes and additions to the portfolio.
 | 2026-06-20 | README                           | Added Repository Structure section with annotated file tree and project overview prose. |
 | 2026-06-20 | Housekeeping                     | Removed internal process documents (`PORTFOLIO_GUIDE.md`, `PORTFOLIO_QUICK_GUIDE.md`) not intended for public readers. |
 | 2026-12-13 | Visual_Portfolio | Rebuilt the site from the final M.Sc. thesis: new story structure, thesis figures (WebP), flagship ML section, dark theme default, mobile layout fixes; updated CV; added Pre-Cure recommendation letter (`rec_3.pdf`); removed old figures and `IRD Logo Export.html`. |
+| 2026-12-13 | Visual_Portfolio | Replaced the Tailwind CDN runtime with a prebuilt, minified `site.css` (faster first load; identical rendering). |
